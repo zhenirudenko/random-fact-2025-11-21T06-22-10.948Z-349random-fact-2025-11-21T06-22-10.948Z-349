@@ -1,2 +1,5 @@
-# random-fact-2025-11-21T06-22-10.948Z-349random-fact-2025-11-21T06-22-10.948Z-349
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The "naked recreation and travel" industry has grown by 233% in the past decade
+
+*Generated on 2025-11-21T06:22:12.446Z*
